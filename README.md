@@ -44,7 +44,7 @@ The implementation is structured around five research questions:
 The experiments use the *Mitsui Commodity Prediction Challenge* dataset:
 
 🔗 **Kaggle Link:**  
-➡️ *[Insert your Kaggle competition or notebook link here]*
+➡️ *(https://www.kaggle.com/competitions/mitsui-commodity-prediction-challenge)*
 
 Dataset details:
 - 1,961 observations  
